@@ -8,7 +8,7 @@ Basic idea of the solution is represented on the chart:
 
 | Topic                                                 |
 | ----------------------------------------------------- |
-| [Gateway]()                                  |
+| [Gateway](https://github.com/user17359/Heartbeat/wiki/Gateway)                                  |
 | [Mobile app]()                         |
 | [Server]()                    |
 | [Adding custom sensor]()             |
