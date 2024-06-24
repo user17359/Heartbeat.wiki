@@ -6,6 +6,10 @@ Project aims at creating MIoT platform for collecting biomedical data (starting 
 
 Basic idea of the solution is represented on the chart:
 
+![topology](https://github.com/user17359/Heartbeat/assets/25265265/d56cfcca-5b36-46e0-b0f5-7a6ca259015e)
+
+Details of components are further described here:
+
 | Topic                                                 |
 | ----------------------------------------------------- |
 | [Gateway](https://github.com/user17359/Heartbeat/wiki/Gateway)                                  |
