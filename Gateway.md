@@ -10,6 +10,7 @@ App build with python3, using dependencies
 * bleak
 * bluez_peripheral
 * typer
+* gpiozero
 
 Offered GATT profile:
 
