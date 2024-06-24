@@ -12,7 +12,7 @@ Details of components are further described here:
 
 | Topic                                                 | Description |
 | ----------------------------------------------------- | ----------- |
-| [Gateway](https://github.com/user17359/Heartbeat/wiki/Gateway) | Central device for data collection |
+| [Gateway 👁️‍🗨️ ](https://github.com/user17359/Heartbeat/wiki/Gateway) | Central device for data collection |
 | [Mobile app]()                         | User interface for the solution |
 | [Server]()                    | Simple server equiped with dashboard |
 | [Adding custom sensor]()             | Solution is highly modular and allows for custom implementations |
