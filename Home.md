@@ -10,10 +10,10 @@ Basic idea of the solution is represented on the chart:
 
 Details of components are further described here:
 
-| Topic                                                 |
-| ----------------------------------------------------- |
-| [Gateway](https://github.com/user17359/Heartbeat/wiki/Gateway)                                  |
-| [Mobile app]()                         |
-| [Server]()                    |
-| [Adding custom sensor]()             |
+| Topic                                                 | Description |
+| ----------------------------------------------------- | ----------- |
+| [Gateway](https://github.com/user17359/Heartbeat/wiki/Gateway) | Central device for data collection |
+| [Mobile app]()                         | User interface for the solution |
+| [Server]()                    | Simple server equiped with dashboard |
+| [Adding custom sensor]()             | Solution is highly modular and allows for custom implementations |
 
