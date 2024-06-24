@@ -4,7 +4,9 @@ Device for collecting and transmiting data from sensors. In terms of BLE gateway
 
 Tested setup:
 * Raspberry Pi Zero W running Raspberry Pi OS Lite
-
+   * GPIO17 - LED for bluetooth
+   * GPIO27 - LED for WiFi
+   * GPIO22 - tact switch for connecting
 
 App build with python3, using dependencies
 * bleak
