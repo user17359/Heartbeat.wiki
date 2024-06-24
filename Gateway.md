@@ -13,6 +13,7 @@ App build with python3, using dependencies
 * bluez_peripheral
 * typer
 * gpiozero
+* requests
 
 Offered GATT profile:
 
